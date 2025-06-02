@@ -1,14 +1,12 @@
-# FileSystemAccessRule
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **Path** | Key | String | The path to the item that should have permissions set. | |
 | **Identity** | Key | String | The identity to set permissions for. | |
-| **Rights** | Write | StringArray[] | The permissions to include in this rule. Optional if Ensure is set to value 'Absent'. | `ListDirectory`, `ReadData`, `WriteData`, `CreateFiles`, `CreateDirectories`, `AppendData`, `ReadExtendedAttributes`, `WriteExtendedAttributes`, `Traverse`, `ExecuteFile`, `DeleteSubdirectoriesAndFiles`, `ReadAttributes`, `WriteAttributes`, `Write`, `Delete`, `ReadPermissions`, `Read`, `ReadAndExecute`, `Modify`, `ChangePermissions`, `TakeOwnership`, `Synchronize`, `FullControl` |
+| **Path** | Key | String | The path to the item that should have permissions set. | |
 | **Ensure** | Write | String | Present to create the rule, Absent to remove an existing rule. Default value is 'Present'. | `Present`, `Absent` |
 | **ProcessOnlyOnActiveNode** | Write | Boolean | Specifies that the resource will only determine if a change is needed if the target node is the active host of the filesystem object. The user the configuration is run as must have permission to the Windows Server Failover Cluster. | |
+| **Rights** | Write | StringArray[] | The permissions to include in this rule. Optional if Ensure is set to value 'Absent'. | `ListDirectory`, `ReadData`, `WriteData`, `CreateFiles`, `CreateDirectories`, `AppendData`, `ReadExtendedAttributes`, `WriteExtendedAttributes`, `Traverse`, `ExecuteFile`, `DeleteSubdirectoriesAndFiles`, `ReadAttributes`, `WriteAttributes`, `Write`, `Delete`, `ReadPermissions`, `Read`, `ReadAndExecute`, `Modify`, `ChangePermissions`, `TakeOwnership`, `Synchronize`, `FullControl` |
 | **IsActiveNode** | Read | Boolean | Determines if the current node is actively hosting the filesystem object. | |
 
 ## Description
@@ -66,4 +64,5 @@ Configuration FileSystemAccessRule_SetPermissionOnFolder_Config
     }
 }
 ```
+
 
